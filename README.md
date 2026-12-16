@@ -1,7 +1,31 @@
 # Manufacturing ERP & Material Requirements Planning Simulator
 
 A Python, SQLite and Streamlit portfolio project simulating a fictional electronics manufacturer's material planning process. The model covers a 12-week horizon (January–March 2027), two finished goods, three subassemblies, eight purchased materials, four suppliers and 18 direct BOM relationships.
+## Interactive ERP Dashboard
 
+### Baseline Planning Overview
+
+![Dashboard](Dashboard.png)
+
+### Supplier Purchase Exposure and Planning Exceptions
+
+![Supplier Analysis](Supplier-Analysis.png)
+
+### Demand Increase Scenario (+20%)
+
+![Demand Increase](Demand-Increase.png)
+
+### Combined Demand and Supplier Disruption Scenario
+
+![Supplier Disruption](Supplier-Disruption.png)
+
+### Material Requirements Planning
+
+![MRP Analysis](MRP-Analysis.png)
+
+### SQLite Scenario Audit
+
+![SQL Audit](SQL-Audit.png)
 ## Business objective
 
 Translate finished-goods demand into time-phased manufacturing and procurement suggestions, account for inventory and existing supply, flag timing exceptions, and quantify how demand and supplier disruptions change the plan. This is an original educational simulator, not an SAP/APplus integration or a production ERP implementation.
